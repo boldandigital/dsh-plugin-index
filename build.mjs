@@ -74,6 +74,18 @@ const PLUGINS = [
 		category: 'integration',
 		keywords: ['minimax', 'opendesign', 'quota', 'plan-usage', 'chip', 'combined'],
 	},
+	{
+		name: 'dsh-minimax-native-tool-leak-guard',
+		title: { en: 'MiniMax tool-call leak guard' },
+		description: {
+			en: "Keeps MiniMax's native tool-call protocol out of the session. When the provider fails to turn it into a real tool call, the raw markup is withheld instead of committed as a garbled message, and the request is retried so the tool call the model intended is produced again.",
+		},
+		author: 'boldandigital',
+		homepage: 'https://github.com/boldandigital/dsh-minimax-native-tool-leak-guard',
+		repository: { url: 'https://github.com/boldandigital/dsh-minimax-native-tool-leak-guard' },
+		category: 'model',
+		keywords: ['minimax', 'tool-call', 'malformed-response', 'retry', 'guard', 'llm'],
+	},
 ];
 
 const ICON_BYTES_LIMIT = 32 * 1024;

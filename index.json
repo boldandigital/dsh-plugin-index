@@ -281,6 +281,54 @@
           }
         }
       ]
+    },
+    {
+      "name": "dsh-minimax-native-tool-leak-guard",
+      "title": {
+        "en": "MiniMax tool-call leak guard"
+      },
+      "description": {
+        "en": "Keeps MiniMax's native tool-call protocol out of the session. When the provider fails to turn it into a real tool call, the raw markup is withheld instead of committed as a garbled message, and the request is retried so the tool call the model intended is produced again."
+      },
+      "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJNaW5pTWF4IG5hdGl2ZSB0b29sLWNhbGwgbGVhayBndWFyZCI+CiAgPHRpdGxlPk1pbmlNYXggbmF0aXZlIHRvb2wtY2FsbCBsZWFrIGd1YXJkPC90aXRsZT4KICA8IS0tCiAgICBBIHNoaWVsZCB3aXRoIGEgYnJva2VuIGxpbmUgcnVubmluZyB0aHJvdWdoIGl0OiB0aGUgcmF3IG5hdGl2ZSBwcm90b2NvbAogICAgY29taW5nIG91dCBvZiB0aGUgbW9kZWwsIGNhdWdodCBiZWZvcmUgaXQgcmVhY2hlcyB0aGUgdHJhbnNjcmlwdC4gVGhlCiAgICBzaGllbGQgaXMgdGhlIHN1YmplY3Q7IHRoZSBicm9rZW4gbGluZSBpcyB0aGUgdGhpbmcgaXQgc3RvcHMuCiAgLS0+CiAgPGRlZnM+CiAgICA8bGluZWFyR3JhZGllbnQgaWQ9ImxnLXBsYXRlIiB4MT0iMCIgeTE9IjAiIHgyPSIwIiB5Mj0iMSI+CiAgICAgIDxzdG9wIG9mZnNldD0iMCIgc3RvcC1jb2xvcj0iIzA5MWMzNiIvPgogICAgICA8c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiMwNTEyMWYiLz4KICAgIDwvbGluZWFyR3JhZGllbnQ+CiAgICA8bGluZWFyR3JhZGllbnQgaWQ9ImxnLXNoaWVsZCIgeDE9IjAiIHkxPSIwIiB4Mj0iMCIgeTI9IjEiPgogICAgICA8c3RvcCBvZmZzZXQ9IjAiIHN0b3AtY29sb3I9IiM1N2ViZWUiLz4KICAgICAgPHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjNGFjOGNhIi8+CiAgICA8L2xpbmVhckdyYWRpZW50PgogIDwvZGVmcz4KICA8cmVjdCB3aWR0aD0iNjQiIGhlaWdodD0iNjQiIHJ4PSIxNCIgZmlsbD0idXJsKCNsZy1wbGF0ZSkiLz4KCiAgPCEtLSB0aGUgc2hpZWxkLCBkcmF3biB0byBsZWF2ZSB0aGUgOHB4IG1hcmdpbiBjbGVhciAtLT4KICA8cGF0aCBkPSJNMzIgMTBsMTYgNnYxNGMwIDEwLTYuNiAxNy42LTE2IDIxLTkuNC0zLjQtMTYtMTEtMTYtMjFWMTZ6IgogICAgICAgIGZpbGw9Im5vbmUiIHN0cm9rZT0idXJsKCNsZy1zaGllbGQpIiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz4KCiAgPCEtLSB0aGUgbmF0aXZlIHByb3RvY29sLCBicmVha2luZyBhcyBpdCBoaXRzIHRoZSBzaGllbGQgLS0+CiAgPHBhdGggZD0iTTE0IDMwaDlsNC02IDQgMTIgNC05IDQgNmg3IgogICAgICAgIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzU3ZWJlZSIgc3Ryb2tlLXdpZHRoPSIzLjUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPgoKICA8IS0tIG1vbm9ncmFtIC0tPgogIDxyZWN0IHg9IjM2IiB5PSI0MiIgd2lkdGg9IjI0IiBoZWlnaHQ9IjE4IiByeD0iNiIgZmlsbD0iIzA5MWMzNiIgc3Ryb2tlPSIjNTdlYmVlIiBzdHJva2Utd2lkdGg9IjIiLz4KICA8dGV4dCB4PSI0OCIgeT0iNTUiIGZvbnQtZmFtaWx5PSJ1aS1zYW5zLXNlcmlmLC1hcHBsZS1zeXN0ZW0sU2Vnb2UgVUksUm9ib3RvLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTEiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmZmZmYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGxldHRlci1zcGFjaW5nPSIwLjMiPkxHPC90ZXh0Pgo8L3N2Zz4K",
+      "author": "boldandigital",
+      "homepage": "https://github.com/boldandigital/dsh-minimax-native-tool-leak-guard",
+      "repository": {
+        "url": "https://github.com/boldandigital/dsh-minimax-native-tool-leak-guard"
+      },
+      "metadata": {
+        "category": "model",
+        "labels": [
+          "npm"
+        ],
+        "keywords": [
+          "minimax",
+          "tool-call",
+          "malformed-response",
+          "retry",
+          "guard",
+          "llm"
+        ],
+        "sortKeys": {
+          "stars": 0
+        }
+      },
+      "dist-tags": {
+        "latest": "0.1.0"
+      },
+      "versions": [
+        {
+          "version": "0.1.0",
+          "publishTimestamp": 1797026080,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.5",
+            "node": ">=22"
+          }
+        }
+      ]
     }
   ]
 }
